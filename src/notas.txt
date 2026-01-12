@@ -1,0 +1,6 @@
+- Para descargar las dependencias e inicializar el proyecto
+npm y pnmp para los paquetes con 
+vite@latest 
+
+- Para correr el proyecto:
+pnpm run dev 
